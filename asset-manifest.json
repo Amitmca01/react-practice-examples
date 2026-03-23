@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/react-practice-examples/static/css/main.82e218fb.css",
+    "main.js": "/react-practice-examples/static/js/main.f5b4ebf9.js",
+    "static/js/453.c9140100.chunk.js": "/react-practice-examples/static/js/453.c9140100.chunk.js",
+    "static/media/nature.jpg": "/react-practice-examples/static/media/nature.ce5e9689822d6060876b.jpg",
+    "static/media/img (2).jpg": "/react-practice-examples/static/media/img (2).b45274db0c724cd58574.jpg",
+    "static/media/img (1).jpg": "/react-practice-examples/static/media/img (1).0ecea391f43e6080cc27.jpg",
+    "static/media/img (3).jpg": "/react-practice-examples/static/media/img (3).e30cd11ef5437fd9f82a.jpg",
+    "static/media/img (4).jpg": "/react-practice-examples/static/media/img (4).f12670723bec8c54157e.jpg",
+    "static/media/logo.svg": "/react-practice-examples/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/react-practice-examples/index.html",
+    "main.82e218fb.css.map": "/react-practice-examples/static/css/main.82e218fb.css.map",
+    "main.f5b4ebf9.js.map": "/react-practice-examples/static/js/main.f5b4ebf9.js.map",
+    "453.c9140100.chunk.js.map": "/react-practice-examples/static/js/453.c9140100.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.82e218fb.css",
+    "static/js/main.f5b4ebf9.js"
+  ]
+}
