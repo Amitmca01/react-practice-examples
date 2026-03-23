@@ -1,0 +1,76 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.stopWatch{background: #f4f4f4;}
+
+.stopWatch,.aboutPage,.CardGall,.digitalWatch,.incDecNum {
+  padding: 80px 0;  
+}
+
+.stopWatch h1{
+  font-size: 54px;
+  position: absolute;
+  top: 60px;
+}
+.stopWatch .buttons{
+  position: relative;
+  margin-top:0;
+  width: 100%;
+  height: 36px;
+  font-size: 21px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+.stopWatch .btnSpace{
+  display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    flex-direction: column;
+}
+.stopWatch .start{
+    background-color: rgb(210, 126, 22);
+}
+.stopWatch .stop{
+  background-color: red;  
+}
+.stopWatch .reset{
+  background-color: blue;
+}
+.stopWatch .start, .stopWatch .stop, .stopWatch .reset{
+    padding: 10px 30px;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+.aboutPage{background-color: rgb(255, 255, 255);}
+.CardGall{background-color: blueviolet;}
+/* .digitalWatch{} */
+.incDecNum{background-color: coral;}
+
